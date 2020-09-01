@@ -1,1 +1,3 @@
-Welcome to the PoGF [[wiki]]!
+[[Setup]]
+[[Your turn]]
+[[Winning the Game]]
