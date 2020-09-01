@@ -1,0 +1,1 @@
+Boundaries are cards that indicate what Musical Actions or Foods you can not take.
